@@ -37,14 +37,14 @@ To clone using HTTPS Protocol, run:
 ## 📋 Prerequisites
 Before you start working with the project, make sure you have the following tools and technologies installed:
 
-* IDE: IntelliJ IDEA Ultimate
-* SGBD: DBeaver Community
-* APIs: Postman
-* VCS: Git
-* SDK: JDK 17 LTS (Zulu)
-* Compilation Tool: Maven
-* DB: Postgres
-* DB: H2 Database
+> * IDE: IntelliJ IDEA Ultimate
+> * SGBD: DBeaver Community
+> * APIs: Postman
+> * VCS: Git
+> * SDK: JDK 17 LTS (Zulu)
+> * Compilation Tool: Maven
+> * DB: Postgres
+> * DB: H2 Database
 
 ## 🔧 Installation
 ### 🐋 Docker
@@ -91,12 +91,12 @@ To test your RESTful API using Postman, follow these steps:
 ## 🛠️ Built With
 The following tools and technologies were used to create this project:
 
-* Java: Programming language used (Version: 17 LTS)
-* Spring Boot: Framework for building the application (Version: 3.1.2)
-* Maven: Dependency Manager
-* Spring Data JPA: Spring Framework subproject that supports and facilitates JPA (Java Persistence API) integration
-* H2 Database: In-memory database for testing
-* PostgreSQL: Relational database management system (Version: 15.0)
+> * Java: Programming language used (Version: 17 LTS)
+> * Spring Boot: Framework for building the application (Version: 3.1.2)
+> * Maven: Dependency Manager
+> * Spring Data JPA: Spring Framework subproject that supports and facilitates JPA (Java Persistence API) integration
+> * H2 Database: In-memory database for testing
+> * PostgreSQL: Relational database management system (Version: 15.0)
 
 ## 📌 Version
 Release 1.0
@@ -116,10 +116,10 @@ This project was based on the following repository:
 [github.com/devsuperior/dslist-backend](https://github.com/devsuperior/dslist-backend)
 
 🎁 Thanks
-> This project is purely for academic purposes.
-> Future plans include adding more libraries and features.
-> A frontend with Angular or React will be added.
-> Deployment will be completed in the next version.
+> * This project is purely for academic purposes.
+> * Future plans include adding more libraries and features.
+> * A frontend with Angular or React will be added.
+> * Deployment will be completed in the next version.
 
 Thank you for visiting the DSListV2 repository! If you have any questions or suggestions, feel free to reach out to the author. 
 
